@@ -1,0 +1,24 @@
+/* Ajustes mobile */
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+img,video,canvas,svg{max-width:100%}
+.bloco-oauth{display:flex;flex-direction:column;gap:8px;align-items:stretch;text-align:center}
+.btn-oauth{display:block;text-decoration:none;text-align:center;padding:14px 16px;box-sizing:border-box}
+.oauth-ou{margin:4px 0 0;font-size:.8rem;opacity:.7}
+@media (max-width:820px){
+  body{min-height:100dvh}
+  #hud-lateral{max-width:86vw;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+  .barra-mobile{top:calc(8px + env(safe-area-inset-top))}
+  #conteudo-principal{padding:14px 12px calc(90px + env(safe-area-inset-bottom));min-width:0}
+  table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  pre,code{white-space:pre-wrap;word-break:break-word}
+  h1{font-size:1.5rem}
+  h2{font-size:1.2rem}
+  a,button,select,input{touch-action:manipulation}
+}
+@media (max-width:480px){
+  .acoes-login{gap:10px}
+  .cartao-login{border-radius:12px}
+  .desafio-codigo-linha code{font-size:1.1rem;word-break:break-all}
+  input,select,textarea{width:100%;box-sizing:border-box}
+}
